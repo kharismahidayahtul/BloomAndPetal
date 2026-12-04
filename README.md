@@ -25,8 +25,11 @@ Beberapa materi Java yang diterapkan dalam program ini:
 - Collections (ArrayList): Digunakan untuk menyimpan dan mengelola kumpulan data.
 
 ## Screenshot GUI
-1. Tampilan Flower Inventory
+1. Overview
+   ! [Overview](screenshots/overview.jpeg)
+   
+2. Flower Inventory
    ![Flower Inventory](screenshots/flower-inventory.jpeg)
 
-2. Tampilan Customer Orders
+3. Customer Orders
    ![Customer Orders](screenshots/customer-orders.jpeg)
