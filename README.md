@@ -26,7 +26,7 @@ Beberapa materi Java yang diterapkan dalam program ini:
 
 ## Screenshot GUI
 1. Overview
-   ! [Overview](screenshots/overview.jpeg)
+   ![Overview](screenshots/overview.jpeg)
    
 2. Flower Inventory
    ![Flower Inventory](screenshots/flower-inventory.jpeg)
