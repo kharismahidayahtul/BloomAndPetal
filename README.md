@@ -1,9 +1,9 @@
 # Bloom & Petal - Flower Shop Management System
 
 ## Identitas
-Nama: Kharisma Hidayahtullaili Wijaya
-NIM: L0125120
-Kelas: Informatika C
+- Nama: Kharisma Hidayahtullaili Wijaya
+- NIM: L0125120
+- Kelas: Informatika C
 
 ## Deskripsi Program
 Bloom & Petal adalah program aplikasi sederhana untuk membantu mengelola toko bunga. Program ini dibuat menggunakan bahasa pemrograman Java dengan tampilan GUI (Graphical User Interface), sehingga pengguna bisa mengelola data melalui tampilan aplikasi tanpa harus memasukkan perintah lewat terminal.
