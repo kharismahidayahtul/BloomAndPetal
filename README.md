@@ -26,7 +26,7 @@ Beberapa materi Java yang diterapkan dalam program ini:
 
 ## Screenshot GUI
 1. Tampilan Flower Inventory
-   ![Flower Inventory](screenshots/flower-inventory.png)
+   ![Flower Inventory](screenshots/flower-inventory.jpeg)
 
 2. Tampilan Customer Orders
-   ![Customer Orders](screenshots/customer-orders.png)
+   ![Customer Orders](screenshots/customer-orders.jpeg)
